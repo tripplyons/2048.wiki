@@ -1,1 +1,2 @@
-Welcome to the 2048 wiki!
+An AI for 2048
+==============
