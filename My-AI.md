@@ -25,6 +25,13 @@ Optimal Tile Order
 --+--+--+--
  1| 2| 3| 4
 ```
+```
+▒━━┓
+┏━━┛
+┗━━┓
+█━━┛
+```
+
 
 "Stalling"
 ----------
@@ -38,4 +45,3 @@ When the bottom-left corner is not the biggest tile, you should make making it b
 
 Special Cases
 -------------
-
