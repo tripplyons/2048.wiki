@@ -36,7 +36,7 @@ Optimal Tile Order
 "Stalling"
 ----------
 
-When when the bottom-left corner is a small number, you should move down or right, respectively, until a 2 or a 4 pops up, then you can insert it, to pile on it.
+When an important position contains is a small number, you should move down, left, or right, respectively, until a 2 or a 4 pops up, then you can insert it, to pile on it.
 
 Piling
 ------
